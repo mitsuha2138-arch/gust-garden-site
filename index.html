@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Official Gust Garden website with game codes, updates, rewards, and Roblox launch information."
+    />
+    <title>Gust Garden | Codes, Updates, Rewards</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;650;750;850&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Gust Garden home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Gust Garden</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#codes">Codes</a>
+        <a href="#updates">Updates</a>
+        <a href="#rewards">Rewards</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <canvas id="leaf-scene" aria-hidden="true"></canvas>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Roblox 2D idle cleanup game</p>
+          <h1 id="hero-title">Gust Garden</h1>
+          <p class="hero-copy">
+            Sweep leaves, unlock tools, hire robots, collect pets, and rebirth into stronger backyard storms.
+          </p>
+          <div class="hero-actions" aria-label="Main actions">
+            <a class="button primary" href="#codes">Get Codes</a>
+            <a class="button secondary" href="#updates">Latest Update</a>
+          </div>
+          <div class="hero-stats" aria-label="Game highlights">
+            <span><strong>10</strong> tools</span>
+            <span><strong>4</strong> zones</span>
+            <span><strong>3</strong> starter codes</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="notice-band" id="play">
+        <div>
+          <strong>Roblox page coming soon.</strong>
+          <span>When the game is public, replace this line with the live Roblox experience link.</span>
+        </div>
+      </section>
+
+      <section class="section codes-section" id="codes" aria-labelledby="codes-title">
+        <div class="section-heading">
+          <p class="eyebrow">Free rewards</p>
+          <h2 id="codes-title">Game Codes</h2>
+          <p>Redeem these in-game from the Codes menu. New codes will appear here after updates and events.</p>
+        </div>
+
+        <div class="code-grid" id="code-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section split-section" id="updates" aria-labelledby="updates-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Build notes</p>
+          <h2 id="updates-title">Latest Update</h2>
+          <p>Fresh systems added to the current prototype branch.</p>
+        </div>
+
+        <div class="update-panel">
+          <div class="update-version">Prototype v0.2</div>
+          <ul class="update-list">
+            <li>Daily rewards, quests, achievements, and rebirths.</li>
+            <li>New zones with stronger leaf values.</li>
+            <li>Pets, cosmetic skins, timed events, and codes.</li>
+            <li>Loading screen, layered sound effects, and cleaner UI flow.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section rewards-section" id="rewards" aria-labelledby="rewards-title">
+        <div class="section-heading">
+          <p class="eyebrow">Progress loop</p>
+          <h2 id="rewards-title">What To Grind For</h2>
+        </div>
+
+        <div class="reward-grid">
+          <article>
+            <span class="reward-tag">Tools</span>
+            <h3>From Hands To Rocket Engine</h3>
+            <p>Upgrade your clearing range and power through ten tool tiers.</p>
+          </article>
+          <article>
+            <span class="reward-tag">Robots</span>
+            <h3>Cleaner Helpers</h3>
+            <p>Unlock slow robots that push leaves while you keep moving.</p>
+          </article>
+          <article>
+            <span class="reward-tag">Pets</span>
+            <h3>Small Boosts</h3>
+            <p>Collect companions that improve value, range, or clearing power.</p>
+          </article>
+          <article>
+            <span class="reward-tag">Rebirth</span>
+            <h3>Permanent Multipliers</h3>
+            <p>Reset short-term progress to stack long-term power.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Quick answers</p>
+          <h2 id="faq-title">FAQ</h2>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>Where do I redeem codes?</summary>
+            <p>Open the in-game Codes menu, type the code exactly as shown, then press Redeem.</p>
+          </details>
+          <details>
+            <summary>Do codes expire?</summary>
+            <p>Some event codes may expire later. The active list on this page should stay current.</p>
+          </details>
+          <details>
+            <summary>Can I play on console?</summary>
+            <p>Yes. The game has custom movement support for keyboard, controller stick, and D-pad.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Gust Garden</span>
+      <span>Unofficial pre-launch website for the Roblox experience.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
